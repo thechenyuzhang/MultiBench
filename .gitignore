@@ -163,3 +163,9 @@ dmypy.json
 *.hdf5
 *.png
 .vector_cache/*
+
+# Local development files
+.venv/
+venv/
+.env
+.env.local
